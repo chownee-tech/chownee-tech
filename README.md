@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there 👋, I'm ChowNee!
+- 🎓 I'm currently studying **Computer Science and Engineering (CSE)** at Independent University, Bangladesh (IUB).
+- I'm learning **Python** and practicing problem-solving.
+- Learning and exploring Git and GitHub as a new coder.
+- Feel free to check out my practice repositories!
 
 <!--
 **chownee-tech/chownee-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
